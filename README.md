@@ -184,7 +184,9 @@ Short tracks matter here. Each capacitor belongs directly beside the part it ser
 
 **Front panel board:** C1 and C2 are on the display's 3.3 V supply.
 
-**Open point on main board V1.0:** C1, C8, C9, C10 and C11 are too far from their parts. Move them before ordering, and export the gerbers again. C10 and C11 matter most, because an SD card draws current in bursts and can cause read errors or reset the Pico. On a V1.0 board that is already made, solder 10 µF and 100 nF across J3 pins 4 and 3, and 100 nF across U1 pins 14 and 7.
+Main board V1.0 follows this table. If you change the layout, keep these capacitors where they are. C10 and C11 matter most, because an SD card draws current in bursts and can otherwise cause read errors or reset the Pico.
+
+Before exporting gerbers, press **B** in the board editor to refill the ground areas, then run the design rules check and save.
 
 ### Board files
 
